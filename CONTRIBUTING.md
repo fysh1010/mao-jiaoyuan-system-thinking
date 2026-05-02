@@ -1,4 +1,4 @@
-# Contributing to jiaoyuan-skills
+# Contributing to system-strategy-skills
 
 感谢你对本技能的关注！欢迎贡献。
 
@@ -6,7 +6,7 @@
 
 ### 报告问题
 
-如果你在使用中发现问题，请通过 [GitHub Issues](https://github.com/fysh1010/jiaoyuan-skills/issues) 提交，包含：
+如果你在使用中发现问题，请通过 [GitHub Issues](https://github.com/fysh1010/system-strategy-skills/issues) 提交，包含：
 - 使用的 AI 工具和版本
 - 触发场景描述
 - 期望行为 vs 实际行为
@@ -22,7 +22,6 @@
 ### 改进方向
 
 - 新增商业案例解析
-- 补充更多哲学名言
 - 优化分析框架的输出格式
 - 添加更多语言的翻译（英文等）
 - 修复分析逻辑中的不足
@@ -32,6 +31,7 @@
 - **不涉及政治**：所有贡献必须遵循本技能的"纯思维方法论"原则，不讨论政治立场
 - **有据可依**：新增案例和分析需标注来源
 - **诚实边界**：标注框架的失效场景，不过度宣传
+- **中性表述**：使用通用方法论术语，不使用敏感专属名词
 
 ## License
 
